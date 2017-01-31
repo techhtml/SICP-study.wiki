@@ -6,4 +6,5 @@ Welcome to the SICP-study wiki!
   * [pdf](https://github.com/sarabander/sicp-pdf)
   * [google play book](https://play.google.com/store/books/details?id=MXZQAwAAQBAJ)
  * 번역서
-  * [알라딘](http://www.aladin.co.kr/shop/wproduct.aspx?ItemId=997205)
+  * [YES24](http://www.yes24.com/24/goods/23951885)
+
